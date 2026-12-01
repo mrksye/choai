@@ -22,11 +22,12 @@ import { locale, t, type Locale } from "~/core/i18n"
 /**
  * The page that explains the app, in the language the app is speaking — the
  * site keeps English at its root and every other language under its own name.
+ * A language the site has not been written in yet is sent to the English one.
  */
 const DOCS: Readonly<Record<Locale, string>> = {
   en: "https://choai.dev/",
   ja: "https://choai.dev/ja/",
-  fr: "https://choai.dev/fr/",
+  fr: "https://choai.dev/",
 }
 
 export function ShortcutsHelp(): JSX.Element {
