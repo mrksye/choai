@@ -272,6 +272,11 @@ The rule only runs where Cloudflare is answering, so the name keeps a proxied
 DNS record of its own once it is detached from `choai-docs`: an `AAAA` to `100::`,
 which points nowhere and is never reached.
 
+## Contributing
+
+Open an issue before writing code — an issue alone is welcome, and may simply
+be implemented. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## License
 
 GPL-3.0-or-later.
